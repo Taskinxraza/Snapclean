@@ -23,7 +23,7 @@ jobs:
       uses: gradle/actions/setup-gradle@v3
 
     - name: Build with Gradle
-      run: gradle assembleDebug
+      run: gladle.assamble.debug.0Y
 
     - name: Upload APK
       uses: actions/upload-artifact@v4
