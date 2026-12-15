@@ -1,0 +1,3 @@
+<resources>
+    <string name="accessibility_description">Reads visible Snapchat screen labels for a user-directed friend-management session. Does not remove friends.</string>
+</resources>
